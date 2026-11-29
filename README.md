@@ -1,23 +1,29 @@
-# Corporate Identity
-
-Ontwerp en maak voor een opdrachtgever een website op basis van een bestaande huisstijl.
-
-De instructie vind je in: [WIKI](https://github.com/fdnd-task/look-and-feel-corporate-identity/wiki)
+#  Pediaconnect
 
 
-# Titel
-<!-- Geef je project een titel en schrijf in één zin wat het is -->
+## Description
 
-## Beschrijving
-<!-- In de Beschrijving staat hoe je project er uit ziet, hoe het werkt en wat je er mee kan. -->
-<!-- Voeg een mooie poster visual toe 📸 -->
-<!-- Voeg een link toe naar Github Pages 🌐-->
+Een website voor kinderartsen die van elkaar willen leren en connecties met elkaar willen leggen
 
-## Kenmerken
-<!-- Bij Kenmerken staat welke technieken zijn gebruikt en hoe. Wat is de HTML structuur? Wat zijn de belangrijkste dingen in CSS? Wat is er met Javascript gedaan en hoe? Misschien heb je een framwork of library gebruikt? -->
+## Getting Started
 
-## Bronnen
+Om de website te bekijken kan je naar: https://sambalsamss.github.io/look-and-feel-corporate-identity/ gaan
 
-## Licentie
+### Dependencies
 
-This project is licensed under the terms of the [MIT license](./LICENSE).
+Gebouwt met HTML CSS en javascript
+
+Authors
+
+Contributors names and contact info
+
+ex. Sam van Dijk
+
+## License
+
+This project is licensed under the [NAME HERE] License - see the LICENSE.md file for details
+
+## Acknowledgments
+
+Inspiration, code snippets, etc.
+https://www.figma.com/design/EJEXRWKJcgaRjUzIWEhgq9/OVERDRACHT-Pediaconnect--FINAL-version-NVK-kleuren-?node-id=6-2&p=f&t=6bdu2CNYDZoj26da-0 
